@@ -1,0 +1,1 @@
+EEWBot wikiにようこそ！
