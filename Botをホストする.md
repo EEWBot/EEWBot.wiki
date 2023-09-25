@@ -18,8 +18,7 @@ APIキーには以下の許可が必要です
 - `socket.start`
 - `socket.list`
 - `socket.close`
-- `eew.get.forecast` (`eew.forecast`契約の場合)
-- `eew.get.warning` (`eew.warning`契約の場合)
+- `eew.get.forecast`
 
 許可ドメイン(リファラ)を設定した場合、config.jsonの項目`dmdataOrigin`を設定してください。
 
