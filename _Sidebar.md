@@ -9,6 +9,7 @@
 
 **Bot運用者向け**
 - [注意点](Botをホストする#注意点必ずお読みください)
+- [Project DM-D.S.Sについて](Botをホストする#project-dm-dssについて)
 - [対応Javaバージョン](Botをホストする#javaバージョン)
 - [環境変数](Botをホストする#環境変数)
 - [config.json](Botをホストする#configjson)
