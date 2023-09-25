@@ -1,4 +1,4 @@
-<img align="center" src="https://cdn.discordapp.com/avatars/329257498668302346/7582f611d95b33514b7acdf08b5a5e35.png?size=256" width="85">
+[<p align="center"><img src="https://cdn.discordapp.com/avatars/329257498668302346/7582f611d95b33514b7acdf08b5a5e35.png?size=256" width="85" height="85" title="EEWBot Logo"></p>](Home)
 
 ## EEWBot
 - [Botの利用における免責事項](Botの利用における免責事項)
