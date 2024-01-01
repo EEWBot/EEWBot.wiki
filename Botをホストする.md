@@ -22,6 +22,55 @@ APIキーには以下の許可が必要です
 
 許可ドメイン(リファラ)を設定した場合、config.jsonの項目`dmdataOrigin`を設定してください。
 
+## ダウンロード
+
+- [Release (jar)](https://github.com/Team-Fruit/EEWBot/releases/latest)
+
+## 実行
+
+```sh
+java -Dfile.encoding=UTF-8 -jar eewbot.jar
+```
+
+初回起動時は、設定ファイル`config.json`を生成し、終了します。  
+設定項目`token`にDiscordのBotのトークンを、`dmdataAPIKey` にProject DM-D.S.Sのトークンを入力し、再度実行して下さい。  
+詳細は [config.json](#configjson) をお読みください。
+
+## Docker
+
+- [Docker Hub](https://hub.docker.com/r/teamfruit/eewbot)
+- [GitHub Packages](https://github.com/Team-Fruit/EEWBot/pkgs/container/eewbot)
+
+Botは設定ファイルなど永続化する必要のあるファイルを生成します。  
+以下はいくつかの例です。
+
+設定ファイル置き場のホストのディレクトリを作成、移動
+
+```sh
+$ mkdir eewbot && cd $_
+```
+
+新規インスタンス作成
+
+```sh
+$ docker volume create --name eewbot
+$ docker run -e TOKEN=<Your bot token> \
+             -v ${PWD}:/etc/eewbot \
+             -v eewbot:/var/lib/eewbot \
+             --name eewbot \
+             -t -d teamfruit/eewbot
+```
+
+別の環境からの移行の場合
+
+```sh	
+$ docker run -e TOKEN=<Your bot token> \	
+             -v ${PWD}:/etc/eewbot \	
+             -v ${PWD}:/var/lib/eewbot \	
+             --name eewbot \	
+             -t -d teamfruit/eewbot	
+```
+
 ## Javaバージョン
 ||8|11|17|
 |-|-|-|-|
