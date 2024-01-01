@@ -49,7 +49,7 @@ APIキーには以下の許可が必要です
 |`dmdataAPIKey`|Project DM-D.S.SのAPIキー|
 |`dmdataOrigin`|Project DM-D.S.Sにリクエストするオリジン（`https://`または`http://`から始まるURL）|
 |`dmdataMultiSocketConnect`|Project DM-D.S.SにWebSocketを二重で接続するフラグ<br>有効にするとWebSocket接続数を2消費し、東京エンドポイントと大阪エンドポイントに同時接続します|
-|`nptServer`|時刻同期に使用するNTPサーバのアドレス|
+|`nptServer`|時刻同期に使用するNTPサーバのアドレス (開発者のtypoにより n**pt**です。ご確認ください。) |
 |`defaultLanuage`|言語設定（現在機能していません）|
 |`systemChannel`|Botが配信の高速化のために使用するテキストチャンネルのID|
 |`debug`|デバッグモードの有効化フラグ|
